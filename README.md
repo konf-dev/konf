@@ -3,7 +3,7 @@
 # Konf
 
 **An operating system for AI agents**
-
+Heads-up: This is a vibe-coded Proof of Concept (PoC)
 [![CI](https://github.com/konf-dev/konf/actions/workflows/ci.yml/badge.svg)](https://github.com/konf-dev/konf/actions/workflows/ci.yml)
 [![License: BSL-1.1](https://img.shields.io/badge/License-BSL--1.1-blue.svg)](LICENSE)
 
